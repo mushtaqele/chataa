@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat Clone",
+  "description": "A fully functional replica of the ChatGPT interface, powered by Google's Gemini API. It features a familiar UI with a sidebar for chat history, a main conversation window, and real-time streaming responses.",
+  "requestFramePermissions": []
+}
